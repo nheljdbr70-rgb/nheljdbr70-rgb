@@ -28,3 +28,7 @@
 | Интеграции | Telegram Bot API, AmoCRM, REST API / Webhooks |
 | Данные | PostgreSQL, NocoDB, Excel/CSV, парсинг (requests, BeautifulSoup) |
 | Инфраструктура | Docker, Linux/VPS, SSH, Git, Beget |
+
+## 📩 Контакты
+
+Telegram: @Danskiy70 | Email: nhejdb70@gmail.com
