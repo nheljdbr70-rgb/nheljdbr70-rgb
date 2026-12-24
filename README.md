@@ -12,35 +12,19 @@
 - **Python-скриптов** для обработки данных
 - **n8n** для построения workflow
 - **Claude Code** для вайбкодинга
+- **Telegram-боты** для поддержки, уведомлений и записи клиентов
+- **Интеграции** CRM ↔ мессенджеры ↔ email ↔ таблицы
+- **Парсинг** сайтов и API
 
 ---
 
 ## 🛠 Стек технологий
 
 | Категория | Инструменты |
-|-----------|-------------|
-| Языки | Python, Bash |
+|---|---|
+| Языки | Python, SQL, Bash |
 | Автоматизация | n8n, GitHub Actions |
-| ИИ | Ollama (Qwen, Llama), Claude Code |
-| Данные | CSV, Excel, Markdown |
-| Инфраструктура | Git, GitHub CLI, Windows |
-
----
-
-## 📦 Проекты
-
-### Data Anomaly Detector
-Универсальный аудитор табличных данных. Ищет пропуски, дубликаты и выбросы в Excel/CSV файлах.
-- **Стек:** Python, argparse, openpyxl
-- **Особенность:** Работает локально, без облака (152-ФЗ compliant)
-
----
-
-## 📬 Контакты
-
-- **Email:** nheljdbr70@gmail.com
-- **GitHub:** [nheljdbr70-rgb](https://github.com/nheljdbr70-rgb)
-
----
-
-> *"Лучший код — тот, который не нужно писать вручную"*
+| AI | Ollama (Qwen, Llama), Claude Code, GigaChat, OpenAI API |
+| Интеграции | Telegram Bot API, AmoCRM, REST API / Webhooks |
+| Данные | PostgreSQL, NocoDB, Excel/CSV, парсинг (requests, BeautifulSoup) |
+| Инфраструктура | Docker, Linux/VPS, SSH, Git, Beget |
