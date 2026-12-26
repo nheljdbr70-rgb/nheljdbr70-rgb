@@ -29,6 +29,9 @@
 | Данные | PostgreSQL, NocoDB, Excel/CSV, парсинг (requests, BeautifulSoup) |
 | Инфраструктура | Docker, Linux/VPS, SSH, Git, Beget |
 
+🎓 Учебные проекты
+
+Контур — клиентский портал заявок — Python без внешних зависимостей, Docker Compose: заявки клиентов, переписка с оператором, история статусов. Запуск локально и в контейнере; данные только вымышленные.
 ## 📩 Контакты
 
 Telegram: @Danskiy70 | Email: nhejdb70@gmail.com
